@@ -46,3 +46,13 @@ dev.db
 
 .vercel
 .env*
+
+# Agregado en el respaldo pre-formateo 2026-12
+dist/
+*.jks
+*.keystore
+key.properties
+venv/
+.venv/
+__pycache__/
+.dart_tool/
